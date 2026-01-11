@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hey there! 😺
 
-<!--
-**CongThanh245/CongThanh245** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Cong Thanh**, a software developer based in Vietnam 🇻🇳  
 
-Here are some ideas to get you started:
+I'm trying to learn code without getting asleep :D
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- React / Next.js  
+- TypeScript / JavaScript  
+- Tailwind CSS  
+- Node.js
+- Java 
+
+### About ME 🐍
+- I love cats
+- I enjoy evaluating human behavior
+- Interested in spiritual things
+- Maybe love japanese cultural..
+
+
+**Reach me at:**  
+- GitHub: https://github.com/CongThanh245  
+- Email: nguynthanhkt@gmail.com
